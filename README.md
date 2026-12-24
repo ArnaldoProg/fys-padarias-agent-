@@ -68,7 +68,6 @@ fys-padarias-agent/
 │   ├── ativacao-pdv/SKILL.md              Checklist de visibilidade e experimentação
 │   └── revisao-tom-fys/SKILL.md           Revisão de tom leve e autêntico
 ├── docs/
-│   ├── como-usar.md                       Como rodar no harness ou em qualquer chat de IA
 │   └── projeto-final.md                   Documentação completa no formato de entrega do desafio
 └── examples/
     └── simulacoes-atendimento.md          Exemplos práticos de conversas e saídas
@@ -76,11 +75,103 @@ fys-padarias-agent/
 
 ---
 
-## 🚀 Como começar
+## 📥 Como baixar o agente
 
-1. **Em um harness (recomendado):** clone ou baixe esta pasta e abra no Google Antigravity, Claude Code, Codex, OpenCode ou Hermes. O harness lê automaticamente o arquivo `AGENTS.md`.
-2. **Em qualquer chat de IA:** siga o passo a passo em [docs/como-usar.md](docs/como-usar.md).
-3. **Quer ver na prática?** Abra [examples/simulacoes-atendimento.md](examples/simulacoes-atendimento.md).
+Escolha a opção mais simples para você:
+
+### Opção 1 — Com Git (clone)
+
+No terminal, rode o comando abaixo:
+
+```bash
+git clone https://github.com/ArnaldoProg/fys-padarias-agent-.git
+```
+
+### Opção 2 — Sem Git (baixar `.zip` e extrair)
+
+1. No topo da página do repositório no GitHub, clique no botão verde **Code**.
+2. Clique em **Download ZIP**.
+3. Localize o arquivo `.zip` na sua pasta de downloads, clique com o botão direito e escolha **Extrair tudo...** (no Windows) ou dê um duplo clique para descompactar (no macOS/Linux).
+
+> Depois de baixar (pelo Git ou pelo `.zip`), você terá a pasta do agente com o arquivo `AGENTS.md` na raiz.
+
+---
+
+## 🚀 Como usar o agente
+
+Você pode rodar este agente de duas formas: **em um harness compatível com `AGENTS.md`** (recomendado) ou **em qualquer chat de IA**.
+
+### Em um harness (recomendado)
+
+1. Abra a pasta baixada ou clonada (a que contém o arquivo `AGENTS.md`) em um harness compatível:
+   - **Google Antigravity**
+   - **Claude Code** (usa o `CLAUDE.md`, que aponta para o `AGENTS.md`)
+   - **Codex**
+   - **OpenCode**
+   - **Hermes**
+2. O harness lê o `AGENTS.md` automaticamente. A partir daí, basta conversar em português natural — o agente ativa a skill certa sozinho.
+
+### Em qualquer chat de IA (sem harness)
+
+1. Copie e cole como mensagem inicial o conteúdo de `AGENTS.md`, `agent/persona.md` e `agent/guardrails.md`.
+2. Em seguida, envie o arquivo de `knowledge/` relevante para o seu pedido (`marca-fys.md`, `cenario-padarias.md` ou `objecoes-e-respostas.md`).
+3. Por fim, faça o seu pedido normalmente.
+
+---
+
+## 📝 Exemplos de pedidos prontos (do vendedor)
+
+**1. Criar abordagem no WhatsApp:**
+```text
+Preciso mandar uma mensagem curta no WhatsApp para o dono de uma padaria de bairro em Campinas (SP).
+Ele vende bastante salgado e almoço executivo, mas nunca colocou FYS na geladeira.
+```
+
+**2. Responder objeção na hora:**
+```text
+Acabei de ouvir do dono da padaria: "Minha geladeira já tá cheia e ninguém pede essa marca aqui".
+O que eu respondo de forma leve, sem pressionar e sem inventar desconto?
+```
+
+**3. Treinar antes de entrar na loja (roleplay):**
+```text
+Faz o papel de um dono de padaria corrido e cético pra eu treinar meu pitch de 30 segundos antes de entrar.
+```
+
+**4. Priorizar padarias na rota:**
+```text
+Quero montar uma ordem de ataque entre 3 regiões: cidade de São Paulo, Salvador e Manaus.
+O que devo priorizar e o que preciso validar antes de abordar?
+```
+
+**5. Checklist de visibilidade depois do "sim":**
+```text
+Fechei um teste com Guaraná da Amazônia, Laranja-pera e Guaraná Zero.
+Me monta um checklist simples de geladeira e balcão pra eu combinar com o dono e as latas não ficarem escondidas.
+```
+
+**6. Revisar o tom de uma mensagem:**
+```text
+Revisa essa mensagem pra ficar mais com a cara da FYS, sem virar piadinha forçada:
+"Prezado parceiro comercial, venho apresentar nossa solução sinérgica de bebidas gaseificadas premium..."
+```
+
+> Quer ver respostas completas? Abra [examples/simulacoes-atendimento.md](examples/simulacoes-atendimento.md).
+
+---
+
+## ☁️ Como publicar alterações no GitHub
+
+Se você baixou a pasta e quer enviar ou atualizar no repositório:
+
+```bash
+git init
+git add .
+git commit -m "Estrutura inicial do Agente FYS na Padaria"
+git branch -M main
+git remote add origin https://github.com/ArnaldoProg/fys-padarias-agent-.git
+git push -u origin main
+```
 
 ---
 
